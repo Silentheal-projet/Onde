@@ -1,0 +1,7 @@
+signature=5c4fdcc28edf89532133cb374951842cec6c3d69785d4eeea3762615c95d4d7f30447fa9484e42e9e8f36d6a9a76ae3ea8a344edb7e6315b52751f6cd908b902
+onde-maj 1
+version=1.6.0
+taille=9089443
+sha256=5df3340baa939a0893e9aba95337b8a307b53627f4a1b815f211a587359c03c6
+fichier=Onde-1.6.0.exe
+notes=Les mascottes sont maintenant dans un dossier à part, et vous pouvez ajouter la vôtre depuis les réglages. Onde pèse 9 Mo au lieu de 50. Limule et Nero ne sont plus fournies.

@@ -1,0 +1,83 @@
+ONDE 1.6.0, une barre flottante pour Windows 11
+
+LANCER
+  Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
+  « Informations complémentaires », puis « Exécuter quand même ».
+
+UTILISER
+  Souris sur une appli        aperçu de ses fenêtres. Clic pour y aller, croix pour fermer.
+                              Si l'appli joue de la musique : jaquette, titre et boutons précédent, pause, suivant.
+  Sous une icône              point : ouverte. Orange : elle vous réclame. Barre : téléchargement ou copie en cours.
+                              Pastille : ce que l'appli affiche elle-même, comme les messages non lus. Une appli ouverte
+                              avant Onde peut devoir être relancée une fois.
+  Clic sur le volume          volume général, par appli, et choix de la sortie (casque, enceintes…).
+  Clic sur une appli          l'ouvre, la réduit ou la montre. S'il y a plusieurs fenêtres, montre les aperçus.
+  Clic droit sur une appli    ses derniers fichiers, fermer, épingler, détacher, nouvelle fenêtre, administrateur, changer l'ordre.
+                              Ces listes viennent de Windows. Elles se coupent dans les réglages, page Contenu.
+  Clic molette sur une appli  nouvelle fenêtre.
+  Molette sur la barre        volume, aussi dans les menus. Se coupe dans les réglages, page Contenu.
+  Clic droit sur le volume, le Wi-Fi ou l'heure   les réglages Windows correspondants.
+  Flèche tout à droite        petites icônes des programmes. Clic, double-clic et clic droit comme sous Windows.
+                              La fenêtre reste ouverte : recliquez sur la flèche ou cliquez ailleurs pour la fermer.
+                              « Ouvert par Onde » : ce programme n'a pas donné son icône à Onde. Relancez-le une fois
+                              pendant qu'Onde tourne, et ses clics marcheront en entier.
+  Mascotte                    clic : menu Démarrer. Clic droit : ses réglages. Si elle est cachée, un bouton la remplace.
+
+  Les applis viennent de votre barre Windows au premier lancement. Dès que vous en épinglez, détachez ou déplacez
+  une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.
+  Pour ajouter celles qui manquent : réglages, page Général, « Reprendre les épingles de Windows ».
+
+MISES A JOUR
+  Onde regarde une fois par jour sur GitHub s'il y a une nouvelle version et vous demande avant de l'installer.
+  Pour chercher tout de suite, ou couper la recherche automatique : cliquez sur le numéro de version, en bas à gauche des réglages.
+  Chaque version est signée ; sans la bonne signature, elle est refusée.
+  L'ancienne version reste à côté, sous le nom Onde-precedente.exe, et revient toute seule si la nouvelle ne démarre pas.
+
+COULEURS DU FOND D'ECRAN
+  Réglages, page Couleurs, « Suivre le fond d'écran ». La barre prend la couleur la plus présente de l'écran principal
+  et change avec lui. Désactivez l'option pour retrouver vos couleurs. L'image est lue sur le PC, rien n'est envoyé.
+
+LANCER AVEC WINDOWS
+  Réglages, page Général, « Lancer avec Windows ». Coupé au départ. Onde ajoute alors une seule ligne à votre liste de
+  démarrage ; elle est retirée quand vous coupez l'option. Coupez-la avant de supprimer Onde.
+
+PLACE DE LA BARRE
+  Réglages, page Barre.
+  Écrans : sur l'écran principal, ou sur tous.
+  Se cacher toute seule : jamais, si une fenêtre prend sa place, ou toujours. Mettez la souris au bord de l'écran pour la revoir.
+  Fenêtres agrandies : elles s'arrêtent à la barre, ou passent derrière. La taille des icônes se règle à part.
+
+REVENIR A LA BARRE WINDOWS
+  Clic droit dans un espace vide de la barre, « Revenir à la barre Windows ».
+  Ou « Quitter Onde », en bas à gauche des réglages.
+
+MASCOTTE
+  Réglages, page Mascotte : choisissez Silenth, Rosélia, Ezio, Sona ou l'une des vôtres. Le changement est immédiat et gardé.
+  Elles sont dans le dossier « mascottes », à côté de Onde.exe. Au premier lancement, Onde y télécharge les siennes (35 Mo) et vérifie chaque fichier.
+  Ajouter la vôtre : « Ajouter une mascotte… » dans la liste, ou déposez le fichier dans ce dossier. Une image .png suffit ;
+  un .zip de planches permet les animations. N'ajoutez que des images que vous avez le droit d'utiliser : vous en êtes responsable.
+  En retirer une : effacez son fichier.
+  Elle danse quand une appli de musique joue (Spotify, Deezer…). Le navigateur est ignoré, sauf si vous l'activez.
+  Même activé, les lives Twitch ne la font pas danser quand leur onglet a été vu.
+  Même page : l'afficher ou non, sa taille, ses petits gestes au repos, ses yeux qui suivent la musique, et leur sensibilité.
+  Cette dernière option écoute la sortie son du PC, jamais le micro. Rien n'est enregistré ni envoyé.
+
+SI LA BARRE WINDOWS NE REVIENT PAS
+  1. Ctrl + Maj + Échap, onglet Processus, clic droit sur « Explorateur Windows », Redémarrer.
+  2. Si elle continue à se cacher : Paramètres, Personnalisation, Barre des tâches, Comportements,
+     décochez « Masquer automatiquement la barre des tâches ».
+
+CE QUE FAIT LE PROGRAMME
+  Il ne modifie aucun fichier de Windows. Sur Internet, il lit seulement les mises à jour et ses mascottes sur GitHub ; il n'envoie aucune
+  donnée sur vous. Comme pour tout téléchargement, GitHub voit l'adresse Internet du PC.
+  Il garde vos réglages dans %APPDATA%\Onde (reglages.txt et sa sauvegarde, applis.txt, icones.txt et erreur.txt en cas de plantage).
+  Un journal.txt se crée à côté de Onde.exe.
+  Pour le supprimer : quittez Onde, puis effacez Onde.exe, le dossier « mascottes » et ce dossier.
+  Vous verrez deux processus « Onde » : le second sert à rendre la barre Windows si le premier s'arrête, et à relancer Onde
+  si elle a planté.
+
+CODE
+  Le dossier « code » contient tout le code, en Rust. Licences de la police et des bibliothèques : LICENCES.txt.
+  Mises à jour : github.com/Silentheal-projet/Onde-maj
+  Pour fabriquer : cargo build --release --target x86_64-pc-windows-gnu. Tests : cargo test.
+  Le dossier code\silenth contient les poses communes à toutes les mascottes. code\outils\paquets.py fabrique les .zip des mascottes.

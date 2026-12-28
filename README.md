@@ -1,0 +1,62 @@
+# Onde
+
+Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son de votre musique et une petite mascotte qui vit dessus.
+
+![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
+
+**[Télécharger Onde 1.6.0](https://github.com/Silentheal-projet/Onde-maj/raw/main/Onde-1.6.0.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement.
+
+## Ce qu'elle fait
+
+- **Vos applis** : aperçu des fenêtres au survol, fichiers récents au clic droit, progression des téléchargements et messages non lus sur l'icône.
+- **La musique** : pochette, titre et boutons au survol du lecteur. Le bord de la barre suit le son.
+- **Le son** : volume général, volume de chaque appli et choix de la sortie, casque ou enceintes.
+- **Les petites icônes** : Discord, Steam et les autres, avec leurs vrais menus.
+- **Vos écrans** : sur l'écran principal ou sur tous. Elle peut se cacher toute seule.
+- **Votre style** : six ambiances, vos propres couleurs, ou celles de votre fond d'écran.
+
+| Couleurs | Barre |
+| --- | --- |
+| ![Page Couleurs des réglages](images/reglages-couleurs.png) | ![Page Barre des réglages](images/reglages-barre.png) |
+
+## Installer
+
+1. Créez un dossier, par exemple `Documents\Onde`, et mettez-y le fichier téléchargé. Vous pouvez le renommer `Onde.exe`.
+2. Double-cliquez dessus. Windows affichera sans doute une alerte, car Onde n'a pas de certificat payant : « Informations complémentaires », puis « Exécuter quand même ».
+3. Au premier lancement, Onde télécharge ses mascottes dans un dossier `mascottes`, juste à côté.
+
+Pour retrouver la barre de Windows : clic droit dans un espace vide d'Onde, puis « Revenir à la barre Windows ».
+
+## Ajouter votre mascotte
+
+![Page Mascotte des réglages](images/reglages-mascotte.png)
+
+Une simple image `.png` suffit : réglages, page Mascotte, « Ajouter une mascotte… ». Pour une mascotte animée, suivez le guide [MASCOTTES.md](MASCOTTES.md) : il contient aussi un texte prêt à coller dans ChatGPT pour la faire dessiner.
+
+N'ajoutez que des images que vous avez le droit d'utiliser. Vous êtes responsable de celles que vous ajoutez.
+
+## Questions fréquentes
+
+**Est-ce qu'Onde modifie Windows ?**
+Non. Elle cache la barre de Windows et la rend quand vous la quittez. Si Onde plante, un second petit programme rend la barre et relance Onde.
+
+**Est-ce qu'elle envoie mes données ?**
+Non. Sur Internet, elle lit seulement ses mises à jour et ses mascottes, ici, sur GitHub. Comme pour tout téléchargement, GitHub voit votre adresse Internet. Vos réglages restent sur votre PC.
+
+**Est-ce qu'elle écoute mon micro ?**
+Non. Pour faire bouger les yeux de la mascotte, elle écoute la sortie son du PC, seulement si vous activez l'option. Rien n'est enregistré.
+
+**Comment se mettent les mises à jour ?**
+Onde regarde une fois par jour s'il y en a une et demande avant de l'installer. Chaque version est signée : sans la bonne signature, elle est refusée. Vous pouvez couper cette vérification.
+
+**Et sous Windows 10 ?**
+Elle est faite pour Windows 11. Elle peut fonctionner sous Windows 10, mais ce n'est pas encore vérifié.
+
+**Comment la supprimer ?**
+Coupez « Lancer avec Windows » si vous l'aviez activé, quittez Onde, puis effacez son dossier et `%APPDATA%\Onde`.
+
+## Un problème ?
+
+Ouvrez une [demande](https://github.com/Silentheal-projet/Onde-maj/issues) et expliquez ce qui se passe. Le fichier `journal.txt`, à côté d'`Onde.exe`, aide beaucoup. Il contient les noms de vos programmes : relisez-le avant de le partager.
+
+Mode d'emploi complet : [LISEZMOI.txt](LISEZMOI.txt). Licences de la police et des bibliothèques : [LICENCES.txt](LICENCES.txt).
