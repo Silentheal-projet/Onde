@@ -1,3 +1,5 @@
+<a href="https://silentheal.fr"><img src="images/banniere.png" width="100%" alt="Silenth, le robot au casque, et l'adresse silentheal.fr"></a>
+
 <img src="images/logo.png" width="96" alt="Logo d'Onde">
 
 # Onde
