@@ -6,16 +6,19 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.7.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.7.0.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
+**[Télécharger Onde 1.8.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.8.0.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
 
 ## Ce qu'elle fait
 
 - **Vos applis** : aperçu des fenêtres au survol, fichiers récents au clic droit, progression des téléchargements et messages non lus sur l'icône.
 - **La musique** : passez la souris sur le titre pour voir la pochette, les boutons et la progression. Cliquez sur la ligne pour avancer ou reculer. Le bord de la barre suit le son.
+- **Vos notes** : de petites feuilles colorées sur le bureau, avec des cases à cocher. Un bouton les affiche ou les cache, et vous les retrouvez à chaque ouverture.
 - **Le son** : volume général, volume de chaque appli et choix de la sortie, casque ou enceintes.
 - **Les petites icônes** : Discord, Steam et les autres, avec leurs vrais menus.
 - **Vos écrans** : sur l'écran principal ou sur tous. Elle peut se cacher toute seule.
 - **Votre style** : six ambiances, vos propres couleurs, ou celles de votre fond d'écran.
+
+![Des notes de couleur, dont une avec des cases à cocher](images/notes.png)
 
 | Couleurs | Barre |
 | --- | --- |
@@ -54,7 +57,7 @@ N'ajoutez que des images que vous avez le droit d'utiliser. Vous êtes responsab
 Non. Elle cache la barre de Windows et la rend quand vous la quittez. Si Onde plante, un second petit programme rend la barre et relance Onde.
 
 **Est-ce qu'elle envoie mes données ?**
-Non. Sur Internet, elle lit seulement ses mises à jour et ses mascottes, ici, sur GitHub. Comme pour tout téléchargement, GitHub voit votre adresse Internet. Vos réglages restent sur votre PC.
+Non. Sur Internet, elle lit seulement ses mises à jour et ses mascottes, ici, sur GitHub. Comme pour tout téléchargement, GitHub voit votre adresse Internet. Vos réglages et vos notes restent sur votre PC.
 
 **Est-ce qu'elle écoute mon micro ?**
 Non. Pour faire bouger les yeux de la mascotte, elle écoute la sortie son du PC, seulement si vous activez l'option. Rien n'est enregistré.

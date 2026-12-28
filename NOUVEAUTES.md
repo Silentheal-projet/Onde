@@ -1,5 +1,11 @@
 # Nouveautés d'Onde
 
+## 1.8.0
+
+- **Notes** : un nouveau bouton dans la barre affiche ou cache de petites feuilles colorées sur le bureau. Six couleurs, cases à cocher, et une punaise pour les garder devant les fenêtres.
+- Texte, couleur, place et taille sont retrouvés à chaque ouverture. Tout reste sur votre PC.
+- **Musique** : un clic sur le titre ouvre le lecteur, un autre le referme.
+
 ## 1.7.0
 
 - **Musique** : passez la souris sur le titre pour voir la pochette, les boutons et la progression. Cliquez sur la ligne pour avancer ou reculer.
