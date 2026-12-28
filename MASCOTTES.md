@@ -1,6 +1,6 @@
 # Créer une mascotte pour Onde
 
-Une simple image suffit. Pour une mascotte animée, vous pouvez dessiner les planches vous-même ou [les faire faire par ChatGPT](#la-faire-créer-par-chatgpt) avec le texte fourni plus bas.
+Une simple image suffit. Pour une mascotte animée, vous pouvez dessiner les planches vous-même ou [les faire faire par ChatGPT](#la-faire-créer-par-chatgpt).
 
 Le fichier va dans le dossier `mascottes`, à côté d'`Onde.exe`. Le bouton « Ajouter une mascotte… », dans les réglages, l'y copie après l'avoir vérifié.
 
@@ -74,6 +74,22 @@ yeux=290.5,469,387,387,10.5,7.5,7.5,50.5,21
 Dans l'ordre, en points de cette image : milieu de l'œil gauche, milieu de l'œil droit, hauteur de l'œil gauche, hauteur de l'œil droit, écart entre deux barres, largeur d'une barre, longueur au repos, longueur en plus au plus fort, et longueur en plus au centre de l'œil.
 
 ## La faire créer par ChatGPT
+
+Le plus simple est **[Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)** : il contient les règles, les scripts d'animation et le contrôle final.
+
+1. Joignez-le à une nouvelle conversation ChatGPT.
+2. Écrivez, avec votre idée à la place du renard :
+
+   > Ouvre ce fichier, suis son SKILL.md, et crée-moi une mascotte pour Onde, un renard avec une écharpe.
+
+3. Regardez la pose proposée, demandez vos changements, puis donnez votre accord pour les animations.
+4. Dans Onde : réglages, page Mascotte, « Ajouter une mascotte… », et choisissez le `.zip` de votre personnage, pas `Mascotte-Onde.zip`.
+
+Si votre compte ChatGPT permet d'installer des skills, installez-y `Mascotte-Onde.zip` une fois pour toutes. Il suffit ensuite d'écrire « Crée-moi une mascotte pour Onde, un renard avec une écharpe ».
+
+Ce fichier convient surtout aux personnages ronds, vus de face, avec deux yeux. Les autres demandent plus de corrections.
+
+### Sans ce fichier
 
 1. Copiez le texte ci-dessous dans ChatGPT et remplacez les parties entre crochets.
 2. Joignez une image de référence si vous en avez une.

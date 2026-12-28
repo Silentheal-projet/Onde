@@ -33,7 +33,18 @@ Pour retrouver la barre de Windows : clic droit dans un espace vide d'Onde, puis
 
 ![Page Mascotte des réglages](images/reglages-mascotte.png)
 
-Une simple image `.png` suffit : réglages, page Mascotte, « Ajouter une mascotte… ». Pour une mascotte animée, suivez le guide [MASCOTTES.md](MASCOTTES.md) : il contient aussi un texte prêt à coller dans ChatGPT pour la faire dessiner.
+Une simple image `.png` suffit : réglages, page Mascotte, « Ajouter une mascotte… ».
+
+Pour une mascotte animée, sans savoir dessiner ni coder :
+
+1. **[Téléchargez Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)**.
+2. Joignez-le à une nouvelle conversation ChatGPT et écrivez, par exemple :
+
+   > Ouvre ce fichier, suis son SKILL.md, et crée-moi une mascotte pour Onde, un renard avec une écharpe.
+
+3. Ajoutez dans Onde le `.zip` que ChatGPT vous donne.
+
+Il faut une conversation où ChatGPT peut ouvrir des fichiers et lancer du code. Pour en savoir plus, ou pour la dessiner vous-même : [MASCOTTES.md](MASCOTTES.md).
 
 N'ajoutez que des images que vous avez le droit d'utiliser. Vous êtes responsable de celles que vous ajoutez.
 
