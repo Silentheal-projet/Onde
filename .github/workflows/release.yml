@@ -1,0 +1,31 @@
+# Crée la Release GitHub quand une nouvelle version d'Onde est mise en ligne.
+# Le texte vient de NOUVEAUTES.md. Une Release déjà créée n'est jamais modifiée.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [maj.txt, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Créer la Release
+        shell: bash
+        run: |
+          git clone -q --depth 1 --branch main "https://github.com/$GH_REPO.git" onde
+          cd onde
+          v=$(sed -n 's/^version=//p' maj.txt)
+          [[ $v =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Version illisible dans maj.txt"; exit 1; }
+          if gh release view "v$v" >/dev/null 2>&1; then echo "La Release $v existe déjà"; exit 0; fi
+          awk -v t="## $v" '$0 == t { ok = 1; next } /^## / { ok = 0 } ok' NOUVEAUTES.md > ../notes.md
+          grep -q '[^[:space:]]' ../notes.md || { echo "Pas de texte pour $v dans NOUVEAUTES.md"; exit 1; }
+          printf '\n[Télécharger Onde %s](https://github.com/%s/raw/main/Onde-%s.exe). Si vous avez déjà Onde, elle vous propose la mise à jour toute seule.\n' "$v" "$GH_REPO" "$v" >> ../notes.md
+          gh release create "v$v" --target "$(git rev-parse HEAD)" --title "Onde $v" --notes-file ../notes.md
