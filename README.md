@@ -6,17 +6,20 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.8.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.8.0.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
+**[Télécharger Onde 1.9.4](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.9.4.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
 
 ## Ce qu'elle fait
 
 - **Vos applis** : aperçu des fenêtres au survol, fichiers récents au clic droit, progression des téléchargements et messages non lus sur l'icône.
 - **La musique** : passez la souris sur le titre pour voir la pochette, les boutons et la progression. Cliquez sur la ligne pour avancer ou reculer. Le bord de la barre suit le son.
+- **La recherche** : applis, fichiers, réglages de Windows et web, juste à côté de la mascotte. Un champ ou une simple loupe, au choix.
 - **Vos notes** : de petites feuilles colorées sur le bureau, avec des cases à cocher. Un bouton les affiche ou les cache, et vous les retrouvez à chaque ouverture.
 - **Le son** : volume général, volume de chaque appli et choix de la sortie, casque ou enceintes.
 - **Les petites icônes** : Discord, Steam et les autres, avec leurs vrais menus.
 - **Vos écrans** : sur l'écran principal ou sur tous. Elle peut se cacher toute seule.
 - **Votre style** : six ambiances, vos propres couleurs, ou celles de votre fond d'écran.
+
+![La recherche ouverte au-dessus de la barre, avec des réglages, des fichiers et le web](images/recherche.png)
 
 ![Des notes de couleur, dont une avec des cases à cocher](images/notes.png)
 

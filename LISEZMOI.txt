@@ -1,4 +1,4 @@
-ONDE 1.8.0, une barre flottante pour Windows 11
+ONDE 1.9.4, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -29,6 +29,13 @@ UTILISER
   Les applis viennent de votre barre Windows au premier lancement. Dès que vous en épinglez, détachez ou déplacez
   une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.
   Pour ajouter celles qui manquent : réglages, page Général, « Reprendre les épingles de Windows ».
+
+RECHERCHE
+  À droite de la mascotte : cliquez, tapez, puis Entrée. Les flèches changent de ligne, Échap referme.
+  Elle trouve vos applis, vos fichiers et les réglages de Windows, puis propose le web et la recherche de Windows.
+  Vous préférez une simple loupe, ou rien ? Réglages, page Recherche. Le site utilisé pour le web se choisit au même endroit.
+  Fichiers : seuls les noms sont lus, dans Bureau, Documents, Téléchargements, Images, Musique et Vidéos.
+  Rien ne part sur Internet avant que vous choisissiez la ligne du web. Onde ne garde pas vos recherches.
 
 NOTES
   Bouton Notes de la barre : un clic les affiche, un autre les cache. Si elles sont sous une fenêtre, le clic les ramène d'abord devant.

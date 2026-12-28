@@ -1,5 +1,14 @@
 # Nouveautés d'Onde
 
+## 1.9.4
+
+- **Recherche** : à droite de la mascotte, elle trouve vos applis, vos fichiers et les réglages de Windows, puis propose le web ou la recherche de Windows.
+- Dans les réglages, vous choisissez un champ, une simple loupe ou rien, et le site utilisé pour le web.
+- La mascotte sort sa loupe pendant que vous cherchez.
+- Seuls les noms de fichiers sont lus, sur votre PC. Rien ne part sur Internet avant que vous choisissiez la ligne du web.
+- **Opacité** : la barre peut devenir entièrement transparente, jusqu'à 0 %.
+- **Menu Démarrer** et recherche de Windows : ils se placent mieux au-dessus de la barre.
+
 ## 1.8.0
 
 - **Notes** : un nouveau bouton dans la barre affiche ou cache de petites feuilles colorées sur le bureau. Six couleurs, cases à cocher, et une punaise pour les garder devant les fenêtres.

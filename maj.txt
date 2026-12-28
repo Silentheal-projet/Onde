@@ -1,7 +1,7 @@
-signature=445681fbace59aeae3ae5fd6353ed733c053fdade62940b001a8694c36481fdba908216b0750f5d2322ecbfd3779fdcba3366b29a1e42fbe2f0b5383d3445d0d
+signature=1d0849727418dac152236df4e77b42e71ac6c6b37edd748b192e4484ea432f3782fa468d98a705a122a4b9ff70adb88680b0216cf26a59ac75fc1e443e0f0c0a
 onde-maj 1
-version=1.8.0
-taille=9240666
-sha256=71c22576a12761c7541b23cd558758a8e10f8cb7c5669e5e51d5c345555a6288
-fichier=Onde-1.8.0.exe
-notes=Nouveau bouton Notes : de petites feuilles colorées sur le bureau, avec des cases à cocher, retrouvées à chaque ouverture. Un clic sur le titre de la musique ouvre le lecteur, un autre le referme. Tout le détail : page GitHub, Nouveautés.
+version=1.9.4
+taille=9489331
+sha256=64a6c246b6511ecbf9a474a61b70ef0414dacd0d8c5062da3ffcf682ebcd49b5
+fichier=Onde-1.9.4.exe
+notes=Nouvelle recherche à droite de la mascotte : applis, fichiers, réglages de Windows et web. Champ, loupe ou rien, au choix dans les réglages. L'opacité de la barre descend jusqu'à 0 %. Tout le détail : page GitHub, Nouveautés.
