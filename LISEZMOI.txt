@@ -1,4 +1,4 @@
-ONDE 1.6.0, une barre flottante pour Windows 11
+ONDE 1.6.1, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -76,8 +76,6 @@ CE QUE FAIT LE PROGRAMME
   Vous verrez deux processus « Onde » : le second sert à rendre la barre Windows si le premier s'arrête, et à relancer Onde
   si elle a planté.
 
-CODE
-  Le dossier « code » contient tout le code, en Rust. Licences de la police et des bibliothèques : LICENCES.txt.
-  Mises à jour : github.com/Silentheal-projet/Onde-maj
-  Pour fabriquer : cargo build --release --target x86_64-pc-windows-gnu. Tests : cargo test.
-  Le dossier code\silenth contient les poses communes à toutes les mascottes. code\outils\paquets.py fabrique les .zip des mascottes.
+SUR INTERNET
+  Page d'Onde et mises à jour : github.com/Silentheal-projet/Onde
+  Licences de la police et des bibliothèques : LICENCES.txt.

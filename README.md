@@ -1,10 +1,12 @@
+<img src="images/logo.png" width="96" alt="Logo d'Onde">
+
 # Onde
 
 Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son de votre musique et une petite mascotte qui vit dessus.
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.6.0](https://github.com/Silentheal-projet/Onde-maj/raw/main/Onde-1.6.0.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement.
+**[Télécharger Onde 1.6.1](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.6.1.exe)** : gratuit, Windows 11 64 bits, 9 Mo, puis 35 Mo de mascottes au premier lancement.
 
 ## Ce qu'elle fait
 
@@ -57,6 +59,6 @@ Coupez « Lancer avec Windows » si vous l'aviez activé, quittez Onde, puis eff
 
 ## Un problème ?
 
-Ouvrez une [demande](https://github.com/Silentheal-projet/Onde-maj/issues) et expliquez ce qui se passe. Le fichier `journal.txt`, à côté d'`Onde.exe`, aide beaucoup. Il contient les noms de vos programmes : relisez-le avant de le partager.
+Ouvrez une [demande](https://github.com/Silentheal-projet/Onde/issues) et expliquez ce qui se passe. Le fichier `journal.txt`, à côté d'`Onde.exe`, aide beaucoup. Il contient les noms de vos programmes : relisez-le avant de le partager.
 
 Mode d'emploi complet : [LISEZMOI.txt](LISEZMOI.txt). Licences de la police et des bibliothèques : [LICENCES.txt](LICENCES.txt).
