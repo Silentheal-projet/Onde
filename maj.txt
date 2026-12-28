@@ -1,7 +1,7 @@
-signature=074c67aa85ca597ef88aaf4895b635fd2819da638ec44f317ec2ce1806cd6d200a46b17c055f0c87a804534fe2e858fac50cb5ed54b25ac4bec6968a4dbbfd0e
+signature=a7e4726f5b2462b32640d229733c828f55724a385d463a5b89eeb46bb0c482104d08589350d3699289710eccbc640692f259d8ff68c611e80db2ae55a39bc407
 onde-maj 1
-version=1.11.4
-taille=11619476
-sha256=b01e060f4ac438c4c80f2d5fc4e4501eaa88fe969ee8d7362e1bd7bdbb5b9a95
-fichier=Onde-1.11.4.exe
-notes=Le menu Démarrer reste au-dessus de la barre, quelle que soit sa taille. En jeu, les clics sur la barre marchent quand le menu Démarrer est ouvert.
+version=1.11.6
+taille=11787125
+sha256=73e072bdfb2be680574faf5c298641c85aa02ef7a87065c4548743cf5301d11f
+fichier=Onde-1.11.6.exe
+notes=Sous Windows 10, le menu Démarrer s'ouvre centré au-dessus de la barre, sans cacher la mascotte, avec la recherche juste dessous.

@@ -1,5 +1,9 @@
 # Nouveautés d'Onde
 
+## 1.11.6
+
+- **Windows 10** : le menu Démarrer s'ouvre centré au-dessus de la barre et ne cache plus la mascotte. Le champ de recherche se place juste dessous, au lieu de recouvrir les tuiles.
+
 ## 1.11.4
 
 - **Menu Démarrer** : il s'ouvre toujours au-dessus de la barre, quelle que soit sa taille, et y reste même quand il s'élargit.

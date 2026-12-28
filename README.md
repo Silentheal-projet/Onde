@@ -6,7 +6,7 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.11.4](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.11.4.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
+**[Télécharger Onde 1.11.6](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.11.6.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
 
 ## Ce qu'elle fait
 
@@ -72,7 +72,7 @@ Non. Pour faire bouger les yeux de la mascotte, elle écoute la sortie son du PC
 Onde regarde une fois par jour s'il y en a une et demande avant de l'installer. Chaque version est signée : sans la bonne signature, elle est refusée. Vous pouvez couper cette vérification.
 
 **Et sous Windows 10 ?**
-Elle est faite pour Windows 11. Elle peut fonctionner sous Windows 10, mais ce n'est pas encore vérifié.
+Elle est faite d'abord pour Windows 11. Elle a été essayée sur un PC sous Windows 10, où le menu Démarrer s'ouvre lui aussi centré au-dessus de la barre. Si quelque chose y cloche, dites-le plus bas.
 
 **Comment la supprimer ?**
 Coupez « Lancer avec Windows » si vous l'aviez activé, quittez Onde, puis effacez son dossier et `%APPDATA%\Onde`.

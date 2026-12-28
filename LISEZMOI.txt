@@ -1,4 +1,4 @@
-ONDE 1.11.4, une barre flottante pour Windows 11
+ONDE 1.11.6, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
