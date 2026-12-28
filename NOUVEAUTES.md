@@ -1,5 +1,10 @@
 # Nouveautés d'Onde
 
+## 1.11.4
+
+- **Menu Démarrer** : il s'ouvre toujours au-dessus de la barre, quelle que soit sa taille, et y reste même quand il s'élargit.
+- **En jeu** : quand vous ouvrez le menu Démarrer pendant un jeu en plein écran, les clics sur la barre fonctionnent. Vos applis, les réglages et les menus s'ouvrent par-dessus le jeu.
+
 ## 1.11.0
 
 - **Agenda** : cliquez sur l'heure, puis sur un jour, pour voir et ajouter ce qui est prévu. Écrivez simplement « 14h30 Dentiste ». Les flèches ou la molette changent de mois.

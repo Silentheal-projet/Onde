@@ -1,7 +1,7 @@
-signature=2241addba19f196846cf61cded9f7aec44af8081a73deb18ebe0a1b1b5a620cf00f748c5be0a7783b87f3986b446a53a08e04e29e1dcc2cb9b4928107b0f8c03
+signature=074c67aa85ca597ef88aaf4895b635fd2819da638ec44f317ec2ce1806cd6d200a46b17c055f0c87a804534fe2e858fac50cb5ed54b25ac4bec6968a4dbbfd0e
 onde-maj 1
-version=1.11.0
-taille=11600657
-sha256=5ffae9a4eececdfe9c9efe2ea0f4b02ddcf435879663e03fa27730501bd8a26d
-fichier=Onde-1.11.0.exe
-notes=Agenda : jours cliquables, rendez-vous et rappels dans une bulle de la mascotte, avec un son réglable. Le lecteur de musique apparaît dès le lancement.
+version=1.11.4
+taille=11619476
+sha256=b01e060f4ac438c4c80f2d5fc4e4501eaa88fe969ee8d7362e1bd7bdbb5b9a95
+fichier=Onde-1.11.4.exe
+notes=Le menu Démarrer reste au-dessus de la barre, quelle que soit sa taille. En jeu, les clics sur la barre marchent quand le menu Démarrer est ouvert.
