@@ -1,7 +1,7 @@
-signature=1d0849727418dac152236df4e77b42e71ac6c6b37edd748b192e4484ea432f3782fa468d98a705a122a4b9ff70adb88680b0216cf26a59ac75fc1e443e0f0c0a
+signature=2241addba19f196846cf61cded9f7aec44af8081a73deb18ebe0a1b1b5a620cf00f748c5be0a7783b87f3986b446a53a08e04e29e1dcc2cb9b4928107b0f8c03
 onde-maj 1
-version=1.9.4
-taille=9489331
-sha256=64a6c246b6511ecbf9a474a61b70ef0414dacd0d8c5062da3ffcf682ebcd49b5
-fichier=Onde-1.9.4.exe
-notes=Nouvelle recherche à droite de la mascotte : applis, fichiers, réglages de Windows et web. Champ, loupe ou rien, au choix dans les réglages. L'opacité de la barre descend jusqu'à 0 %. Tout le détail : page GitHub, Nouveautés.
+version=1.11.0
+taille=11600657
+sha256=5ffae9a4eececdfe9c9efe2ea0f4b02ddcf435879663e03fa27730501bd8a26d
+fichier=Onde-1.11.0.exe
+notes=Agenda : jours cliquables, rendez-vous et rappels dans une bulle de la mascotte, avec un son réglable. Le lecteur de musique apparaît dès le lancement.

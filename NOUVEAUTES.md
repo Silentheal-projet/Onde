@@ -1,5 +1,14 @@
 # Nouveautés d'Onde
 
+## 1.11.0
+
+- **Agenda** : cliquez sur l'heure, puis sur un jour, pour voir et ajouter ce qui est prévu. Écrivez simplement « 14h30 Dentiste ». Les flèches ou la molette changent de mois.
+- **Rappels** : à l'heure dite, la mascotte vous prévient dans une bulle, avec « OK » et « Dans 10 min ». Onde doit être ouverte. Pendant un jeu en plein écran, la bulle attend la fin.
+- **Minuteur** : il a aussi sa bulle.
+- **Son des rappels** : nouvelle page Agenda dans les réglages, pour le couper, régler son volume ou choisir le vôtre (mp3, wav, ogg, flac).
+- Vos rendez-vous restent sur votre PC. Ils ne sont pas reliés au calendrier de Windows, de Google ou d'Outlook.
+- **Musique** : le lecteur apparaît dès le lancement, plus quelques secondes après la barre.
+
 ## 1.9.4
 
 - **Recherche** : à droite de la mascotte, elle trouve vos applis, vos fichiers et les réglages de Windows, puis propose le web ou la recherche de Windows.
