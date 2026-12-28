@@ -1,4 +1,4 @@
-ONDE 1.6.1, une barre flottante pour Windows 11
+ONDE 1.7.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -10,6 +10,8 @@ UTILISER
   Sous une icône              point : ouverte. Orange : elle vous réclame. Barre : téléchargement ou copie en cours.
                               Pastille : ce que l'appli affiche elle-même, comme les messages non lus. Une appli ouverte
                               avant Onde peut devoir être relancée une fois.
+  Souris sur le titre         jaquette, boutons et progression du morceau. Cliquez sur la ligne pour avancer ou reculer.
+                              Un live Twitch ne s'affiche que si aucun autre lecteur n'est ouvert.
   Clic sur le volume          volume général, par appli, et choix de la sortie (casque, enceintes…).
   Clic sur une appli          l'ouvre, la réduit ou la montre. S'il y a plusieurs fenêtres, montre les aperçus.
   Clic droit sur une appli    ses derniers fichiers, fermer, épingler, détacher, nouvelle fenêtre, administrateur, changer l'ordre.
@@ -21,7 +23,7 @@ UTILISER
                               La fenêtre reste ouverte : recliquez sur la flèche ou cliquez ailleurs pour la fermer.
                               « Ouvert par Onde » : ce programme n'a pas donné son icône à Onde. Relancez-le une fois
                               pendant qu'Onde tourne, et ses clics marcheront en entier.
-  Mascotte                    clic : menu Démarrer. Clic droit : ses réglages. Si elle est cachée, un bouton la remplace.
+  Mascotte                    clic : menu Démarrer, qui s'ouvre au-dessus de la barre. Clic droit : ses réglages. Si elle est cachée, un bouton la remplace.
 
   Les applis viennent de votre barre Windows au premier lancement. Dès que vous en épinglez, détachez ou déplacez
   une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.

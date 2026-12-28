@@ -1,0 +1,26 @@
+# Nouveautés d'Onde
+
+## 1.7.0
+
+- **Musique** : passez la souris sur le titre pour voir la pochette, les boutons et la progression. Cliquez sur la ligne pour avancer ou reculer.
+- **Twitch** ne prend plus la place de Spotify ou d'un autre lecteur, même en pause. Un live s'affiche seulement si aucun autre lecteur n'est ouvert.
+- **Fenêtres agrandies** : elles s'arrêtent de nouveau au-dessus de la barre.
+- **Menu Démarrer** : il s'ouvre au-dessus de la barre et ne cache plus la mascotte.
+- L'icône de pause devant le titre est retirée.
+- Les mascottes d'Onde se téléchargent aussi quand on change Onde de dossier.
+
+## 1.6.1
+
+- Nouvelle adresse : github.com/Silentheal-projet/Onde.
+- La mascotte revient au repos après une recherche de mise à jour.
+
+## 1.6.0
+
+- Les mascottes sont dans un dossier à part. Onde pèse 9 Mo au lieu de 50.
+- Vous pouvez ajouter votre propre mascotte depuis les réglages.
+
+## 1.5.3
+
+- Fichiers récents au clic droit sur une appli.
+- Les menus d'iCUE et de G HUB s'ouvrent à côté de leur icône, et NVIDIA a son petit menu.
+- La barre réagit plus vite au son et à la musique.

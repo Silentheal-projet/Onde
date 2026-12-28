@@ -1,7 +1,7 @@
-signature=ce0c56fb600fd0909ff1519274f1d07d1e833b8f86b90e09f57939a4c315111034492dc5dd9d79634121453ffa3bc95b8a655b3518238ff800717c91e3c8e90b
+signature=e40f821fb252283b5b5898a015f34ada0c05c65332b78808b9b795b8c407dccf2c9618d120fed592417cacad1d111567549830f451c70602cd6fe91b6135c30d
 onde-maj 1
-version=1.6.1
-taille=9089429
-sha256=7cdfba30eeed89174e7c3d3b634820d78a69afcb01a18f3221d2f72c240f43ff
-fichier=Onde-1.6.1.exe
-notes=La page d'Onde change d'adresse : github.com/Silentheal-projet/Onde. La mascotte revient au repos après une recherche de mise à jour.
+version=1.7.0
+taille=9147786
+sha256=f1772737992e556377a26fd46ad2ba8b231429e5b35765db14b542c3a5a31a9f
+fichier=Onde-1.7.0.exe
+notes=Souris sur le titre : progression de la musique, cliquable. Un live Twitch ne remplace plus Spotify. Les fenêtres agrandies s'arrêtent à la barre et le menu Démarrer s'ouvre au-dessus. Tout le détail : page GitHub, Nouveautés.
