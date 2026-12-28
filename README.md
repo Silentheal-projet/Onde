@@ -60,7 +60,7 @@ N'ajoutez que des images que vous avez le droit d'utiliser. Vous êtes responsab
 Non. Elle cache la barre de Windows et la rend quand vous la quittez. Si Onde plante, un second petit programme rend la barre et relance Onde.
 
 **Est-ce qu'elle envoie mes données ?**
-Non. Sur Internet, elle lit seulement ses mises à jour et ses mascottes, ici, sur GitHub. Comme pour tout téléchargement, GitHub voit votre adresse Internet. Vos réglages et vos notes restent sur votre PC.
+Non. Sur Internet, elle lit seulement ses mises à jour et ses mascottes, ici, sur GitHub. Comme pour tout téléchargement, GitHub voit votre adresse Internet. Si vous choisissez la ligne du web dans la recherche, votre navigateur s'ouvre et le site choisi reçoit ce que vous avez tapé. Vos réglages et vos notes restent sur votre PC.
 
 **Est-ce qu'elle écoute mon micro ?**
 Non. Pour faire bouger les yeux de la mascotte, elle écoute la sortie son du PC, seulement si vous activez l'option. Rien n'est enregistré.
