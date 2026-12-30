@@ -1,7 +1,7 @@
-signature=a7e4726f5b2462b32640d229733c828f55724a385d463a5b89eeb46bb0c482104d08589350d3699289710eccbc640692f259d8ff68c611e80db2ae55a39bc407
+signature=cf8b467397cad3070ce602762a2347b83ad2ba08388ed2fb1b429fef19e088b5e12582d67dbf92c2427a34ea22e0baef96db3282b15d588afd156ad1f6f6cd05
 onde-maj 1
-version=1.11.6
-taille=11787125
-sha256=73e072bdfb2be680574faf5c298641c85aa02ef7a87065c4548743cf5301d11f
-fichier=Onde-1.11.6.exe
-notes=Sous Windows 10, le menu Démarrer s'ouvre centré au-dessus de la barre, sans cacher la mascotte, avec la recherche juste dessous.
+version=1.12.0
+taille=11929828
+sha256=d7aa872b702a61f5030ec51c05c5669379d1888950b90f56c614c8db73184b26
+fichier=Onde-1.12.0.exe
+notes=Les mascottes peuvent avoir jusqu'à 77 gestes, plus fluides, et arriver en parachute. Un bouton des réglages permet de tous les voir.

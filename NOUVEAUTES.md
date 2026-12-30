@@ -1,5 +1,11 @@
 # Nouveautés d'Onde
 
+## 1.12.0
+
+- **Mascottes** : une mascotte peut maintenant avoir jusqu'à 77 gestes, plus fluides, et certains débordent de sa place. Il faut un paquet prévu pour : les quatre mascottes fournies gardent leurs gestes habituels.
+- **Parachute** : avec un paquet complet, elle peut arriver du haut de l'écran au lancement.
+- **Voir tous ses gestes** : un bouton dans les réglages, page Mascotte, les montre un par un, avec la grande promenade à côté de la barre si elle sait la faire.
+
 ## 1.11.6
 
 - **Windows 10** : le menu Démarrer s'ouvre centré au-dessus de la barre et ne cache plus la mascotte. Le champ de recherche se place juste dessous, au lieu de recouvrir les tuiles.
