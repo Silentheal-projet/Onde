@@ -1,6 +1,6 @@
 # Créer une mascotte pour Onde
 
-Une simple image suffit. Pour une mascotte animée, vous pouvez dessiner les planches vous-même ou [les faire faire par ChatGPT](#la-faire-créer-par-chatgpt).
+Une simple image suffit. Pour une mascotte animée, le plus simple est de [la faire créer par ChatGPT ou Claude](#la-faire-créer-par-chatgpt-ou-claude). Vous pouvez aussi [la dessiner vous-même](#la-dessiner-vous-même).
 
 Le fichier va dans le dossier `mascottes`, à côté d'`Onde.exe`. Le bouton « Ajouter une mascotte… », dans les réglages, l'y copie après l'avoir vérifié.
 
@@ -8,7 +8,133 @@ Le fichier va dans le dossier `mascottes`, à côté d'`Onde.exe`. Le bouton « 
 
 Un fichier `.png`, avec un fond transparent de préférence. Son nom devient celui de la mascotte. Onde retire les bords vides, la pose sur la barre, et elle rebondit quand on clique dessus.
 
-## Une mascotte animée
+## La faire créer par ChatGPT ou Claude
+
+Pas besoin de savoir dessiner ni coder. Un « skill » est un fichier qui apprend un travail à une IA. Celui d'Onde lui apprend à dessiner votre personnage, à le construire en 3D, puis à l'animer.
+
+![Vous validez l'idée, la planche et le modèle 3D, puis les gestes sont fabriqués](images/mascotte-etapes.png)
+
+| Vous utilisez | Téléchargez |
+| --- | --- |
+| ChatGPT | **[Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)** |
+| Claude | **[Mascotte-Onde.skill](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.skill)** |
+
+Les deux contiennent la même chose. Ne les décompressez pas.
+
+### Le plus simple : sans rien installer
+
+1. Ouvrez une nouvelle conversation et joignez le fichier.
+2. Écrivez, avec votre idée à la place du renard :
+
+   > Ouvre ce fichier, suis son SKILL.md, et crée-moi une mascotte pour Onde, un renard avec une écharpe.
+
+3. Ajoutez une image de votre personnage si vous en avez une, de face et sur un fond uni.
+
+Il faut une conversation où l'IA peut ouvrir des fichiers et lancer du code.
+
+### L'installer dans ChatGPT
+
+Une fois installé, vous n'avez plus à joindre le fichier.
+
+![Dans ChatGPT : Plugins, onglet Skills, Add, puis Upload from your computer](images/mascotte-chatgpt.png)
+
+1. Dans le menu de gauche, ouvrez **Plugins**.
+2. Allez dans l'onglet **Skills** et cliquez sur **Add**.
+3. Choisissez **Upload from your computer**, puis `Mascotte-Onde.zip`.
+4. Attendez la fin de la vérification, puis ouvrez une nouvelle conversation.
+
+**Vous ne voyez pas Skills ?** Tous les comptes ne l'ont pas. Joignez le fichier à la conversation, comme au-dessus.
+
+<details>
+<summary>Avec l'application ChatGPT pour Windows ou Codex</summary>
+
+1. Décompressez `Mascotte-Onde.zip`.
+2. Copiez le dossier `mascotte-onde` dans `C:\Users\VotreNom\.agents\skills`. Créez ce dossier s'il n'existe pas.
+3. Relancez l'application.
+
+Sur votre PC, il faut aussi Python 3.10 ou plus récent, avec Pillow et numpy (`python -m pip install Pillow numpy`), et Edge ou Chrome. Edge est déjà dans Windows.
+
+</details>
+
+### L'installer dans Claude
+
+![Dans Claude : autoriser le code, ouvrir Plugins, Add, puis Upload plugin](images/mascotte-claude.png)
+
+1. Dans les réglages, page **Capabilities**, activez **Code execution and file creation**. Selon les comptes, ce réglage s'appelle **Create and edit files**.
+2. Dans le menu de gauche, ouvrez **Plugins**.
+3. Cliquez sur **Add**, puis **Upload plugin**, et choisissez `Mascotte-Onde.skill`.
+4. Ouvrez une nouvelle conversation.
+
+**Vous voyez Customize au lieu de Plugins ?** Ouvrez Customize, puis Skills, cliquez sur **+**, **Create skill**, puis **Upload a skill**.
+
+**Claude refuse le fichier ?** Essayez avec `Mascotte-Onde.zip`.
+
+### Créer votre mascotte
+
+Skill installé, écrivez simplement :
+
+> Crée-moi une mascotte pour Onde, un renard avec une écharpe.
+
+La réponse doit commencer par « Mascotte Onde 5.3 ». Sinon, l'IA n'utilise pas le skill, ou en lit une ancienne copie : supprimez-la, réinstallez et ouvrez une nouvelle conversation.
+
+Elle s'arrête ensuite à chaque étape et attend votre accord :
+
+1. **L'idée** : un premier dessin de face. Cette étape saute si vous avez envoyé une image.
+2. **La planche** : le personnage de face, de profil, de dos, d'en haut et d'en bas.
+3. **Le modèle 3D** : une page à ouvrir dans votre navigateur, pour le tourner et le voir bouger.
+4. **Les gestes** : elle les fabrique, les contrôle et vous donne le `.zip`.
+
+Prenez votre temps avant de dire oui. Un détail corrigé sur la planche se corrige partout ; après les gestes, il faut tout refaire.
+
+![La page du modèle 3D : les vues, la comparaison avec la planche et la liste des gestes](images/mascotte-3d.png)
+
+Sur la page du modèle 3D : **1** change de vue, **2** compare avec la planche, **3** joue un geste. Vous pouvez aussi faire glisser la mascotte pour la tourner.
+
+![Le robot boit un café, le renard joue de la guitare, la chouette dit bonjour](images/mascotte-gestes.gif)
+
+Une mascotte complète a 77 gestes, soit des milliers d'images. C'est long, et cela compte dans les limites de votre compte ChatGPT ou Claude. Si l'IA s'arrête en route, écrivez « continue ».
+
+### L'ajouter dans Onde
+
+![Réglages, page Mascotte, ouvrir la liste, puis « Ajouter une mascotte… »](images/mascotte-ajouter.png)
+
+1. Dans les réglages d'Onde, ouvrez la page **Mascotte**. Un clic droit sur la mascotte y mène directement.
+2. Ouvrez la liste.
+3. Cliquez sur **Ajouter une mascotte…** et choisissez le `.zip` de votre personnage, pas `Mascotte-Onde.zip`.
+
+Avec un paquet complet, le bouton **Voir tous ses gestes**, sur la même page, les montre un par un.
+
+### Deux sortes de paquets
+
+| | Complet | Simple |
+| --- | --- | --- |
+| Nom du fichier | `Nom-77.zip` | `Nom-17.zip` |
+| Gestes | 77, à 30 images par seconde | 17, plus courts |
+| Sorties sur l'écran | Parachute ou vol plané au lancement, grande promenade | Non |
+| Version d'Onde | 1.12.0 ou plus récente | Toutes |
+
+L'IA prépare le paquet complet. Pour l'autre, demandez « Fais-moi aussi le paquet de 17 gestes ».
+
+### Corriger ou reprendre une mascotte
+
+Gardez aussi le dossier du projet que l'IA vous donne : sans lui, elle doit reconstruire le personnage. Joignez-le, puis demandez par exemple :
+
+- « Garde ce modèle et refais seulement le geste café. »
+- « Allège ce paquet. »
+- « Regarde ce paquet, dis-moi quelles animations sont ratées et refais-les. »
+
+### Si quelque chose bloque
+
+- **Onde refuse le fichier** : copiez son message exact dans la conversation. Vérifiez aussi que vous avez Onde 1.12.0 pour un paquet de 77 gestes.
+- **« Pas de navigateur »** : la 3D a besoin d'Edge ou de Chrome là où l'IA travaille. Sans lui, elle propose une mascotte plus simple, vue de face, avec 17 gestes.
+- **La mascotte change de tête** : dites-le, et demandez de corriger le modèle d'après la planche.
+- **Il manque encore des petites choses** : c'est normal. Le résultat change d'un essai à l'autre, et quelques corrections sont souvent utiles.
+
+Utilisez seulement des images que vous avez le droit d'utiliser. Et comme un skill contient des programmes, ne prenez celui-ci que sur cette page.
+
+## La dessiner vous-même
+
+Cette partie décrit le paquet simple, de 17 gestes.
 
 Un fichier `.zip` qui contient des planches `.png`. Seule `auto.png` est obligatoire : elle remplace celles qui manquent.
 
@@ -73,23 +199,12 @@ yeux=290.5,469,387,387,10.5,7.5,7.5,50.5,21
 
 Dans l'ordre, en points de cette image : milieu de l'œil gauche, milieu de l'œil droit, hauteur de l'œil gauche, hauteur de l'œil droit, écart entre deux barres, largeur d'une barre, longueur au repos, longueur en plus au plus fort, et longueur en plus au centre de l'œil.
 
-## La faire créer par ChatGPT
+## Sans le skill : un texte à copier
 
-Le plus simple est **[Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)** : il contient les règles, les scripts d'animation et le contrôle final.
+Si vous ne pouvez pas joindre de fichier, ce texte demande une mascotte simple, vue de face, avec 17 gestes.
 
-1. Joignez-le à une nouvelle conversation ChatGPT.
-2. Écrivez, avec votre idée à la place du renard :
-
-   > Ouvre ce fichier, suis son SKILL.md, et crée-moi une mascotte pour Onde, un renard avec une écharpe.
-
-3. Regardez la pose proposée, demandez vos changements, puis donnez votre accord pour les animations.
-4. Dans Onde : réglages, page Mascotte, « Ajouter une mascotte… », et choisissez le `.zip` de votre personnage, pas `Mascotte-Onde.zip`.
-
-Si votre compte ChatGPT permet d'installer des skills, installez-y `Mascotte-Onde.zip` une fois pour toutes. Il suffit ensuite d'écrire « Crée-moi une mascotte pour Onde, un renard avec une écharpe ».
-
-Ce fichier convient surtout aux personnages ronds, vus de face, avec deux yeux. Les autres demandent plus de corrections.
-
-### Sans ce fichier
+<details>
+<summary>Voir la marche à suivre et le texte</summary>
 
 1. Copiez le texte ci-dessous dans ChatGPT et remplacez les parties entre crochets.
 2. Joignez une image de référence si vous en avez une.
@@ -202,6 +317,8 @@ Montre-moi aussi, avant la livraison :
 
 Livre ensuite le .zip.
 ````
+
+</details>
 
 ## Limites
 

@@ -46,16 +46,18 @@ Pour retrouver la barre de Windows : clic droit dans un espace vide d'Onde, puis
 
 Une simple image `.png` suffit : réglages, page Mascotte, « Ajouter une mascotte… ».
 
-Pour une mascotte animée, sans savoir dessiner ni coder :
+Pour une mascotte animée, sans savoir dessiner ni coder, ChatGPT ou Claude la crée avec vous :
 
-1. **[Téléchargez Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)**.
-2. Joignez-le à une nouvelle conversation ChatGPT et écrivez, par exemple :
+![Vous validez l'idée, la planche et le modèle 3D, puis les gestes sont fabriqués](images/mascotte-etapes.png)
+
+1. Téléchargez **[Mascotte-Onde.zip](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.zip)** pour ChatGPT, ou **[Mascotte-Onde.skill](https://github.com/Silentheal-projet/Onde/raw/main/Mascotte-Onde.skill)** pour Claude.
+2. Joignez-le à une nouvelle conversation et écrivez, par exemple :
 
    > Ouvre ce fichier, suis son SKILL.md, et crée-moi une mascotte pour Onde, un renard avec une écharpe.
 
-3. Ajoutez dans Onde le `.zip` que ChatGPT vous donne.
+3. Validez chaque étape, puis ajoutez dans Onde le `.zip` de votre personnage.
 
-Il faut une conversation où ChatGPT peut ouvrir des fichiers et lancer du code. Pour en savoir plus, ou pour la dessiner vous-même : [MASCOTTES.md](MASCOTTES.md).
+**[Le guide complet, avec l'installation en images](MASCOTTES.md#la-faire-créer-par-chatgpt-ou-claude)**.
 
 N'ajoutez que des images que vous avez le droit d'utiliser. Vous êtes responsable de celles que vous ajoutez.
 
