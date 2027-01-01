@@ -1,4 +1,4 @@
-ONDE 1.14.0, une barre flottante pour Windows 11
+ONDE 1.15.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -57,6 +57,10 @@ MISES A JOUR
 COULEURS DU FOND D'ECRAN
   Réglages, page Couleurs, « Suivre le fond d'écran ». La barre prend la couleur la plus présente de l'écran principal
   et change avec lui. Désactivez l'option pour retrouver vos couleurs. L'image est lue sur le PC, rien n'est envoyé.
+
+COULEURS DE LA POCHETTE
+  Réglages, page Couleurs, « Couleurs de la pochette, pendant la musique » : Non, L'onde ou Toute la barre.
+  La pochette passe devant le fond d'écran et vos couleurs tant que la musique joue. En pause, ils reviennent tout seuls.
 
 LANCER AVEC WINDOWS
   Réglages, page Général, « Lancer avec Windows ». Coupé au départ. Onde ajoute alors une seule ligne à votre liste de

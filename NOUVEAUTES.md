@@ -1,5 +1,10 @@
 # Nouveautés d'Onde
 
+## 1.15.0
+
+- **Les couleurs de la pochette** : pendant la musique, l'onde ou toute la barre peut prendre les couleurs de la pochette. Le choix est dans Réglages, page Couleurs. Au départ, c'est sur Non.
+- **Vos couleurs reviennent toutes seules** en pause ou à la fin, que vous suiviez le fond d'écran ou que vous ayez choisi les vôtres.
+
 ## 1.14.0
 
 - **Semaine ou mois** : l'agenda s'ouvre sur la semaine, et le mois est à un clic. Onde retient votre choix.

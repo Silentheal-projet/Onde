@@ -1,7 +1,7 @@
-signature=0779d3b93fd8ebb0c2091ce80fa6d2f072c267da59ef91b90c155d1cc7e0c4a536b5a2b1efe0cca2fd2dfa5937ad498d09fb0f0b179cb8c7754e8751e9affa0b
+signature=28c84c780f7a92c3719b8849ad9f765f59d1b72eae639dcd0f06acc20cbf87c39ee9e9b4e9e266d5c11b90f5d6984ebb817dfcb1d6f86c6ff2c8ee7c3db11703
 onde-maj 1
-version=1.14.0
-taille=12476997
-sha256=b7910c2d9f16d57fc40c7221dec746d7aeca98f01bc5f33fd4d85d508d22bf99
-fichier=Onde-1.14.0.exe
-notes=L'agenda fait peau neuve : vue Semaine ou Mois, jour choisi en grand, et un point de couleur par agenda.
+version=1.15.0
+taille=12459817
+sha256=e2ac1bad53c5837122aedd2716c2d3abb4ac52c390eeaddd9c96b5469a42b7fa
+fichier=Onde-1.15.0.exe
+notes=L'onde, ou toute la barre, peut prendre les couleurs de la pochette pendant la musique. À choisir dans Réglages, Couleurs.
