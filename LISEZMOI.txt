@@ -1,4 +1,4 @@
-ONDE 1.19.0, une barre flottante pour Windows 11
+ONDE 1.20.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -17,7 +17,7 @@ UTILISER
   Clic sur le volume          volume général, par appli, et choix de la sortie (casque, enceintes…).
   Clic sur une appli          l'ouvre, la réduit ou la montre. S'il y a plusieurs fenêtres, montre les aperçus.
   Clic droit sur une appli    ses derniers fichiers, fermer, épingler, détacher, nouvelle fenêtre, administrateur, changer l'ordre.
-                              Ces listes viennent de Windows. Elles se coupent dans les réglages, page Contenu.
+                              Ces listes viennent de Windows. Elles se coupent dans les réglages, page Applis.
   Clic molette sur une appli  nouvelle fenêtre.
   Molette sur la barre        volume, aussi dans les menus. Se coupe dans les réglages, page Contenu.
   Clic droit sur le volume, le Wi-Fi ou l'heure   les réglages Windows correspondants.
@@ -30,12 +30,12 @@ UTILISER
   Les applis viennent de votre barre Windows au premier lancement. Dès que vous en épinglez, détachez ou déplacez
   une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.
   Pour changer l'ordre : gardez le clic sur une icône, glissez-la, puis relâchez.
-  Pour ajouter celles qui manquent : réglages, page Général, « Reprendre les épingles de Windows ».
+  Pour ajouter celles qui manquent : réglages, page Applis, « Reprendre les épingles de Windows ».
 
 WIDGETS
   Le bouton aux quatre cases, à gauche des notes, ouvre le menu des widgets. Un clic ailleurs le referme.
   Le bouton en haut à droite sert à ranger : glissez un widget pour le déplacer, « - » le retire, et ceux du bas s'ajoutent d'un clic.
-  Pour cacher le bouton de la barre : réglages, page Contenu, « Menu des widgets ».
+  Pour cacher le bouton de la barre : réglages, page Contenu, tuile « Widgets ». Les widgets se choisissent aussi sur cette page.
   Musique    le même mini lecteur que sur le titre. Son volume règle seulement l'appli qui joue, comme le mélangeur de Windows :
              le curseur de l'appli elle-même ne bouge pas. Dans un navigateur, il règle tout le navigateur.
              Aléatoire et répéter n'apparaissent que si l'appli les accepte.
@@ -54,7 +54,8 @@ RECHERCHE
   Elle trouve vos applis, vos fichiers et les réglages de Windows, puis propose le web et la recherche de Windows.
   Elle calcule : tapez 12*8, 15% de 80 ou racine de 16. Entrée copie la réponse. Tout se calcule sur le PC.
   Elle lance un minuteur : tapez minuteur 10, minuteur 1h30 ou minuteur 90 s, puis Entrée.
-  Vous préférez une simple loupe, ou rien ? Réglages, page Recherche. Le site utilisé pour le web se choisit au même endroit.
+  Vous préférez une simple loupe ? Réglages, page Applis. Le site utilisé pour le web se choisit au même endroit.
+  Pour la retirer de la barre : réglages, page Contenu, tuile « Recherche ».
   Fichiers : seuls les noms sont lus, dans Bureau, Documents, Téléchargements, Images, Musique et Vidéos.
   Rien ne part sur Internet avant que vous choisissiez la ligne du web. Onde ne garde pas vos recherches.
 
@@ -67,16 +68,16 @@ NOTES
   Entrée ajoute une case à la suite ; Entrée sur une case vide termine la liste. Ctrl+Z annule.
   Texte, couleur, place et taille sont gardés sur le PC, dans %APPDATA%\Onde\notes.txt, et ne sont jamais envoyés.
   Le texte n'est pas chiffré : n'y mettez pas de mots de passe.
-  Pour retirer le bouton : réglages, page Contenu. Vos notes ne sont pas effacées.
+  Pour retirer le bouton : réglages, page Contenu, tuile « Notes ». Vos notes ne sont pas effacées.
 
 MISES A JOUR
   Onde regarde une fois par jour sur GitHub s'il y a une nouvelle version et vous demande avant de l'installer.
-  Pour chercher tout de suite, ou couper la recherche automatique : cliquez sur le numéro de version, en bas à gauche des réglages.
+  Pour chercher tout de suite, ou couper la recherche automatique : réglages, page Général.
   Chaque version est signée ; sans la bonne signature, elle est refusée.
   L'ancienne version reste à côté, sous le nom Onde-precedente.exe, et revient toute seule si la nouvelle ne démarre pas.
 
 COULEURS DU FOND D'ECRAN
-  Réglages, page Couleurs, « Suivre le fond d'écran ». La barre prend la couleur la plus présente de l'écran principal
+  Réglages, page Apparence, « Suivre le fond d'écran ». La barre prend la couleur la plus présente de l'écran principal
   et change avec lui. Désactivez l'option pour retrouver vos couleurs. L'image est lue sur le PC, rien n'est envoyé.
 
 LANCER AVEC WINDOWS

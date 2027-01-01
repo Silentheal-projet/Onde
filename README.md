@@ -8,7 +8,7 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.19.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.19.0.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
+**[Télécharger Onde 1.20.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.20.0.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
 
 ## Ce qu'elle fait
 
@@ -32,9 +32,9 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Des notes de couleur, dont une avec des cases à cocher](images/notes.png)
 
-| Couleurs | Barre |
+| Apparence | Contenu |
 | --- | --- |
-| ![Page Couleurs des réglages](images/reglages-couleurs.png) | ![Page Barre des réglages](images/reglages-barre.png) |
+| ![Page Apparence des réglages](images/reglages-couleurs.png) | ![Page Contenu des réglages, avec une tuile par bouton de la barre](images/reglages-contenu.png) |
 
 ## Installer
 

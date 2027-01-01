@@ -1,5 +1,13 @@
 # Nouveautés d'Onde
 
+## 1.20.0
+
+- **Des réglages plus simples** : sept pages mieux rangées, et beaucoup moins de texte. Vos choix sont gardés.
+- **La page Contenu en tuiles** : un clic montre ou cache un bouton de la barre, ou un widget du menu.
+- **Apparence** réunit les couleurs et l'onde. **Applis** réunit les aperçus, les fichiers récents, les épingles et la recherche.
+- **Les mises à jour à un seul endroit**, dans la page Général.
+- **Corrigé** : « Remettre le style d'origine » ne touche plus qu'aux couleurs, aux tailles et à l'onde. Avant, il effaçait aussi les autres réglages.
+
 ## 1.19.0
 
 - **Le menu des widgets** : un nouveau bouton dans la barre ouvre un menu avec l'heure et vos widgets. Ajoutez-les, retirez-les et rangez-les à la souris. Le bouton se cache dans Réglages, page Contenu.
