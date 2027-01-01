@@ -1,5 +1,10 @@
 # Nouveautés d'Onde
 
+## 1.18.0
+
+- **Rangez vos applis à la souris** : gardez le clic sur une icône, glissez-la, puis relâchez. Les autres s'écartent, et l'ordre est gardé.
+- Un clic normal ouvre toujours l'appli.
+
 ## 1.17.0
 
 - **La mascotte réagit au PC** : une petite bulle quand le son passe au casque ou aux enceintes, qu'une clé USB se branche, qu'un téléchargement finit ou qu'une manette arrive.

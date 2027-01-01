@@ -1,7 +1,7 @@
-signature=5eb9de1887954845c1c01f6d1e0e19a485cb0eb5a67659a8fdfd6793a80cf77995396582607b37c3aa116b1f68703e82d67a8c83b14dce0dd81db079dc6be20c
+signature=468d80814520d5f9b239683a01010c73946a87bd47ee0dca9781e75224573df5f3c8cf2398896d59811e932cf14b394d0b0fde8c6a1cc81f729be3390185370f
 onde-maj 1
-version=1.17.0
-taille=12474396
-sha256=1f0b3722fc4fa25bf95cc7c2212c653e8d91bc11a35e3ed1d5ce59b62ba721b7
-fichier=Onde-1.17.0.exe
-notes=La mascotte réagit au PC : casque, clé USB, téléchargement fini ou manette. À choisir dans Réglages, Mascotte.
+version=1.18.0
+taille=12539381
+sha256=7bb84c6168ea1cf760818a21571349ff10a79602add3fb6ec546649dcf237da8
+fichier=Onde-1.18.0.exe
+notes=Range tes applis comme tu veux : maintiens le clic sur une icône et glisse-la. L'ordre est gardé.

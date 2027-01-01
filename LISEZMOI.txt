@@ -1,4 +1,4 @@
-ONDE 1.17.0, une barre flottante pour Windows 11
+ONDE 1.18.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -28,6 +28,7 @@ UTILISER
 
   Les applis viennent de votre barre Windows au premier lancement. Dès que vous en épinglez, détachez ou déplacez
   une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.
+  Pour changer l'ordre : gardez le clic sur une icône, glissez-la, puis relâchez.
   Pour ajouter celles qui manquent : réglages, page Général, « Reprendre les épingles de Windows ».
 
 RECHERCHE
