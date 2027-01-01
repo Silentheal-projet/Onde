@@ -1,5 +1,11 @@
 # Nouveautés d'Onde
 
+## 1.14.0
+
+- **Semaine ou mois** : l'agenda s'ouvre sur la semaine, et le mois est à un clic. Onde retient votre choix.
+- **Le jour choisi en grand**, avec ses rendez-vous juste en dessous.
+- **Un point de couleur par agenda** sous les jours occupés, et la même couleur devant chaque rendez-vous.
+
 ## 1.13.0
 
 - **Google Agenda et Outlook** : reliez jusqu'à trois agendas dans les réglages, page Agenda. Vos rendez-vous apparaissent dans le calendrier d'Onde, en lecture seule, avec une couleur par agenda.

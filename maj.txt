@@ -1,7 +1,7 @@
-signature=0842f23bac9d8b483f30791d456b6e821cb72b020aee964729592240afa9cb727b106e2b91270bbb44952e265151996bc5997045b247b49757dd046e0fcdcd03
+signature=0779d3b93fd8ebb0c2091ce80fa6d2f072c267da59ef91b90c155d1cc7e0c4a536b5a2b1efe0cca2fd2dfa5937ad498d09fb0f0b179cb8c7754e8751e9affa0b
 onde-maj 1
-version=1.13.0
-taille=12449279
-sha256=d42e561ec820a5d2336f5ec1194f443d454285e1704d519ef14fbe9400ccb56e
-fichier=Onde-1.13.0.exe
-notes=Google Agenda et Outlook dans Onde : collez le lien de votre agenda dans les réglages. La mascotte vous prévient 10 minutes avant.
+version=1.14.0
+taille=12476997
+sha256=b7910c2d9f16d57fc40c7221dec746d7aeca98f01bc5f33fd4d85d508d22bf99
+fichier=Onde-1.14.0.exe
+notes=L'agenda fait peau neuve : vue Semaine ou Mois, jour choisi en grand, et un point de couleur par agenda.

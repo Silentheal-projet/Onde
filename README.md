@@ -8,7 +8,7 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 
 ![Onde avec ses quatre mascottes : Silenth, Rosélia, Ezio et Sona](images/barre.png)
 
-**[Télécharger Onde 1.13.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.13.0.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
+**[Télécharger Onde 1.14.0](https://github.com/Silentheal-projet/Onde/raw/main/Onde-1.14.0.exe)** : gratuit, Windows 11 64 bits, 12 Mo, puis 35 Mo de mascottes au premier lancement. [Ce qui change dans cette version](NOUVEAUTES.md).
 
 ## Ce qu'elle fait
 
@@ -16,7 +16,7 @@ Une barre des tâches flottante pour Windows 11, avec un bord qui ondule au son 
 - **La musique** : passez la souris sur le titre pour voir la pochette, les boutons et la progression. Cliquez sur la ligne pour avancer ou reculer. Le bord de la barre suit le son.
 - **La recherche** : applis, fichiers, réglages de Windows et web, juste à côté de la mascotte. Un champ ou une simple loupe, au choix.
 - **Vos notes** : de petites feuilles colorées sur le bureau, avec des cases à cocher. Un bouton les affiche ou les cache, et vous les retrouvez à chaque ouverture.
-- **Votre agenda** : cliquez sur l'heure, puis sur un jour, et écrivez « 14h30 Dentiste ». La mascotte vous prévient dans une bulle, avec le son de votre choix. Vous pouvez aussi y relier Google Agenda ou Outlook, en lecture seule.
+- **Votre agenda** : cliquez sur l'heure, choisissez la semaine ou le mois, puis un jour, et écrivez « 14h30 Dentiste ». La mascotte vous prévient dans une bulle, avec le son de votre choix. Vous pouvez aussi y relier Google Agenda ou Outlook, en lecture seule.
 - **Le son** : volume général, volume de chaque appli et choix de la sortie, casque ou enceintes.
 - **Les petites icônes** : Discord, Steam et les autres, avec leurs vrais menus.
 - **Vos écrans** : sur l'écran principal ou sur tous. Elle peut se cacher toute seule.

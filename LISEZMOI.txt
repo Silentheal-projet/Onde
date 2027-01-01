@@ -1,4 +1,4 @@
-ONDE 1.13.0, une barre flottante pour Windows 11
+ONDE 1.14.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -98,7 +98,7 @@ CE QUE FAIT LE PROGRAMME
   si elle a planté.
 
 AGENDA
-  Clic sur l'heure : le calendrier. Clic sur un jour : ce qui est prévu.
+  Clic sur l'heure : le calendrier, par semaine ou par mois. Clic sur un jour : ce qui est prévu. Un point de couleur par agenda.
   Pour ajouter, écrire par exemple « 14h30 Dentiste » puis Entrée.
   Avec une heure, la mascotte prévient dans une bulle : OK, ou Dans 10 min. Tout reste sur ce PC.
   Le son se règle, se change ou se coupe dans Réglages, page Agenda.
