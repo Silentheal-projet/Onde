@@ -1,5 +1,11 @@
 # Nouveautés d'Onde
 
+## 1.17.0
+
+- **La mascotte réagit au PC** : une petite bulle quand le son passe au casque ou aux enceintes, qu'une clé USB se branche, qu'un téléchargement finit ou qu'une manette arrive.
+- **À vous de choisir** : Réglages, page Mascotte, « Ses réactions au PC ». Le casque et la clé USB sont allumés au départ, le reste est coupé.
+- **Discrète** : la bulle part toute seule, ne passe jamais par-dessus un jeu et laisse la place aux rappels de l'agenda.
+
 ## 1.16.0
 
 - **La recherche calcule** : tapez `12*8`, `15% de 80` ou `49,90€ - 30%`, la réponse s'affiche tout de suite. Entrée la copie.

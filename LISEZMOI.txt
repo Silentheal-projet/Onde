@@ -1,4 +1,4 @@
-ONDE 1.16.0, une barre flottante pour Windows 11
+ONDE 1.17.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -81,6 +81,8 @@ REVENIR A LA BARRE WINDOWS
 MASCOTTE
   Réglages, page Mascotte : choisissez Silenth, Rosélia, Ezio, Sona ou l'une des vôtres. Le changement est immédiat et gardé.
   Elles sont dans le dossier « mascottes », à côté de Onde.exe. Au premier lancement, Onde y télécharge les siennes (35 Mo) et vérifie chaque fichier.
+  Ses réactions au PC : une petite bulle quand le son change de sortie, qu'une clé USB se branche, qu'un téléchargement finit
+  ou qu'une manette arrive. Les deux premières sont allumées au départ. Onde lit seulement des noms, sur le PC, et n'en garde aucun.
   Ajouter la vôtre : « Ajouter une mascotte… » dans la liste, ou déposez le fichier dans ce dossier. Une image .png suffit ;
   un .zip de planches permet les animations. N'ajoutez que des images que vous avez le droit d'utiliser : vous en êtes responsable.
   En retirer une : effacez son fichier.

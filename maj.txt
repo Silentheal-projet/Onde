@@ -1,7 +1,7 @@
-signature=7b3259c2547c923f290e4438c9f69812c03b9b427c7d956df22894afef971a0f495a5141532f53f04f36b629dff41e1fd7eab76f277758898a7518cb5740270c
+signature=5eb9de1887954845c1c01f6d1e0e19a485cb0eb5a67659a8fdfd6793a80cf77995396582607b37c3aa116b1f68703e82d67a8c83b14dce0dd81db079dc6be20c
 onde-maj 1
-version=1.16.0
-taille=12511046
-sha256=bcef04c018d4c40ec4f9dcc130e2ca458cd92b066fc6fc04929e7cab79481644
-fichier=Onde-1.16.0.exe
-notes=La recherche calcule : tape 12*8 ou 15% de 80. Et « minuteur 10 » lance un minuteur de 10 minutes.
+version=1.17.0
+taille=12474396
+sha256=1f0b3722fc4fa25bf95cc7c2212c653e8d91bc11a35e3ed1d5ce59b62ba721b7
+fichier=Onde-1.17.0.exe
+notes=La mascotte réagit au PC : casque, clé USB, téléchargement fini ou manette. À choisir dans Réglages, Mascotte.
