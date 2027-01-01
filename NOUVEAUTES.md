@@ -1,5 +1,11 @@
 # Nouveautés d'Onde
 
+## 1.13.0
+
+- **Google Agenda et Outlook** : reliez jusqu'à trois agendas dans les réglages, page Agenda. Vos rendez-vous apparaissent dans le calendrier d'Onde, en lecture seule, avec une couleur par agenda.
+- **Rappel** : la mascotte vous prévient 10 minutes avant. Cela se coupe dans les réglages.
+- **Vie privée** : aucun compte à connecter. Onde utilise le lien secret de votre agenda, le chiffre sur votre PC et n'enregistre pas les rendez-vous.
+
 ## 1.12.0
 
 - **Mascottes** : une mascotte peut maintenant avoir jusqu'à 77 gestes, plus fluides, et certains débordent de sa place. Il faut un paquet prévu pour : les quatre mascottes fournies gardent leurs gestes habituels.

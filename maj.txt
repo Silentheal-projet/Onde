@@ -1,7 +1,7 @@
-signature=cf8b467397cad3070ce602762a2347b83ad2ba08388ed2fb1b429fef19e088b5e12582d67dbf92c2427a34ea22e0baef96db3282b15d588afd156ad1f6f6cd05
+signature=0842f23bac9d8b483f30791d456b6e821cb72b020aee964729592240afa9cb727b106e2b91270bbb44952e265151996bc5997045b247b49757dd046e0fcdcd03
 onde-maj 1
-version=1.12.0
-taille=11929828
-sha256=d7aa872b702a61f5030ec51c05c5669379d1888950b90f56c614c8db73184b26
-fichier=Onde-1.12.0.exe
-notes=Les mascottes peuvent avoir jusqu'à 77 gestes, plus fluides, et arriver en parachute. Un bouton des réglages permet de tous les voir.
+version=1.13.0
+taille=12449279
+sha256=d42e561ec820a5d2336f5ec1194f443d454285e1704d519ef14fbe9400ccb56e
+fichier=Onde-1.13.0.exe
+notes=Google Agenda et Outlook dans Onde : collez le lien de votre agenda dans les réglages. La mascotte vous prévient 10 minutes avant.
