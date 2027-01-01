@@ -1,7 +1,7 @@
-signature=28c84c780f7a92c3719b8849ad9f765f59d1b72eae639dcd0f06acc20cbf87c39ee9e9b4e9e266d5c11b90f5d6984ebb817dfcb1d6f86c6ff2c8ee7c3db11703
+signature=7b3259c2547c923f290e4438c9f69812c03b9b427c7d956df22894afef971a0f495a5141532f53f04f36b629dff41e1fd7eab76f277758898a7518cb5740270c
 onde-maj 1
-version=1.15.0
-taille=12459817
-sha256=e2ac1bad53c5837122aedd2716c2d3abb4ac52c390eeaddd9c96b5469a42b7fa
-fichier=Onde-1.15.0.exe
-notes=L'onde, ou toute la barre, peut prendre les couleurs de la pochette pendant la musique. À choisir dans Réglages, Couleurs.
+version=1.16.0
+taille=12511046
+sha256=bcef04c018d4c40ec4f9dcc130e2ca458cd92b066fc6fc04929e7cab79481644
+fichier=Onde-1.16.0.exe
+notes=La recherche calcule : tape 12*8 ou 15% de 80. Et « minuteur 10 » lance un minuteur de 10 minutes.

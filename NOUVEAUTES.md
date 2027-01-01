@@ -1,5 +1,10 @@
 # Nouveautés d'Onde
 
+## 1.16.0
+
+- **La recherche calcule** : tapez `12*8`, `15% de 80` ou `49,90€ - 30%`, la réponse s'affiche tout de suite. Entrée la copie.
+- **Un minuteur depuis la recherche** : `minuteur 10`, `minuteur 1h30` ou `minuteur 90 s`, puis Entrée. Le temps restant s'affiche sous l'heure.
+
 ## 1.15.0
 
 - **Les couleurs de la pochette** : pendant la musique, l'onde ou toute la barre peut prendre les couleurs de la pochette. Le choix est dans Réglages, page Couleurs. Au départ, c'est sur Non.
