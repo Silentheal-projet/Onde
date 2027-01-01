@@ -1,5 +1,14 @@
 # Nouveautés d'Onde
 
+## 1.19.0
+
+- **Le menu des widgets** : un nouveau bouton dans la barre ouvre un menu avec l'heure et vos widgets. Ajoutez-les, retirez-les et rangez-les à la souris. Le bouton se cache dans Réglages, page Contenu.
+- **Un vrai mini lecteur** : aléatoire, répéter et le volume de l'appli qui joue, en plus de la pochette et de la progression. C'est le même au survol du titre et dans le menu.
+- **Météo** : la température, l'arrivée de la pluie, les prochaines heures et cinq jours, pour la ville que vous choisissez. Données Open-Meteo.
+- **Mon PC** : processeur, mémoire, carte graphique et place libre, en quatre styles au choix.
+- **Un dossier à mot de passe** : caché, ouvert seulement depuis son widget, et reverrouillé quand vous fermez sa fenêtre. Vous choisissez son emplacement. Il est caché, pas chiffré.
+- **Retiré** : les couleurs de la pochette sur l'onde et la barre. Vos couleurs ou celles du fond d'écran restent.
+
 ## 1.18.0
 
 - **Rangez vos applis à la souris** : gardez le clic sur une icône, glissez-la, puis relâchez. Les autres s'écartent, et l'ordre est gardé.

@@ -1,7 +1,7 @@
-signature=468d80814520d5f9b239683a01010c73946a87bd47ee0dca9781e75224573df5f3c8cf2398896d59811e932cf14b394d0b0fde8c6a1cc81f729be3390185370f
+signature=3302b463d57ea378adf4330b92f07b737b4cb48534a51268289a09586f02cd25ef69b27d0959ffe6d8854fa46d7bccd14ae8b8d702250c3fb2ef94233025d70c
 onde-maj 1
-version=1.18.0
-taille=12539381
-sha256=7bb84c6168ea1cf760818a21571349ff10a79602add3fb6ec546649dcf237da8
-fichier=Onde-1.18.0.exe
-notes=Range tes applis comme tu veux : maintiens le clic sur une icône et glisse-la. L'ordre est gardé.
+version=1.19.0
+taille=12939013
+sha256=5e584729b95d54ee5a75538d915f2b3d7849a2f52f5f709c69ffb2bdff04e8ee
+fichier=Onde-1.19.0.exe
+notes=Un menu de widgets : mini lecteur, météo, état du PC, agenda et dossier à mot de passe.

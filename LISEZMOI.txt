@@ -1,4 +1,4 @@
-ONDE 1.18.0, une barre flottante pour Windows 11
+ONDE 1.19.0, une barre flottante pour Windows 11
 
 LANCER
   Double-cliquez sur Onde.exe. Windows affichera sans doute une alerte bleue, car le programme n'est pas signé.
@@ -10,7 +10,8 @@ UTILISER
   Sous une icône              point : ouverte. Orange : elle vous réclame. Barre : téléchargement ou copie en cours.
                               Pastille : ce que l'appli affiche elle-même, comme les messages non lus. Une appli ouverte
                               avant Onde peut devoir être relancée une fois.
-  Souris sur le titre         jaquette, boutons et progression du morceau. Cliquez sur la ligne pour avancer ou reculer.
+  Souris sur le titre         le mini lecteur : jaquette, boutons, progression et volume de l'appli. Cliquez sur la ligne pour
+                              avancer ou reculer, sur la jaquette pour aller à l'appli.
                               Un clic sur le titre ouvre le lecteur, un autre le referme.
                               Un live Twitch ne s'affiche que si aucun autre lecteur n'est ouvert.
   Clic sur le volume          volume général, par appli, et choix de la sortie (casque, enceintes…).
@@ -30,6 +31,23 @@ UTILISER
   une dans Onde, Onde garde sa propre liste, sans toucher à celle de Windows.
   Pour changer l'ordre : gardez le clic sur une icône, glissez-la, puis relâchez.
   Pour ajouter celles qui manquent : réglages, page Général, « Reprendre les épingles de Windows ».
+
+WIDGETS
+  Le bouton aux quatre cases, à gauche des notes, ouvre le menu des widgets. Un clic ailleurs le referme.
+  Le bouton en haut à droite sert à ranger : glissez un widget pour le déplacer, « - » le retire, et ceux du bas s'ajoutent d'un clic.
+  Pour cacher le bouton de la barre : réglages, page Contenu, « Menu des widgets ».
+  Musique    le même mini lecteur que sur le titre. Son volume règle seulement l'appli qui joue, comme le mélangeur de Windows :
+             le curseur de l'appli elle-même ne bouge pas. Dans un navigateur, il règle tout le navigateur.
+             Aléatoire et répéter n'apparaissent que si l'appli les accepte.
+  Météo      écrivez votre ville et choisissez-la. Un clic sur son nom en change. Onde ne cherche jamais où vous êtes.
+             Données : Open-Meteo.com, licence CC BY 4.0, lues au plus toutes les 20 minutes, menu ouvert.
+  Mon PC     processeur, mémoire, carte graphique et place libre. La palette change de style. Rien n'est mesuré menu fermé.
+             La température n'existe que pour les cartes NVIDIA.
+  Cadenas    un dossier caché. Choisissez un mot de passe, puis « Ouvrir ». Il se reverrouille quand vous fermez sa fenêtre.
+             Le petit bouton dossier change son emplacement, une fois déverrouillé.
+             Il est caché, pas chiffré : il arrête les curieux, pas quelqu'un qui fouille le PC. Windows peut garder le nom
+             d'un fichier ouvert dans ses fichiers récents. Mot de passe oublié : vos fichiers restent sur le disque, dans un
+             dossier caché dont le nom commence par un point, au départ dans %APPDATA%\Onde.
 
 RECHERCHE
   À droite de la mascotte : cliquez, tapez, puis Entrée. Les flèches changent de ligne, Échap referme.
@@ -60,10 +78,6 @@ MISES A JOUR
 COULEURS DU FOND D'ECRAN
   Réglages, page Couleurs, « Suivre le fond d'écran ». La barre prend la couleur la plus présente de l'écran principal
   et change avec lui. Désactivez l'option pour retrouver vos couleurs. L'image est lue sur le PC, rien n'est envoyé.
-
-COULEURS DE LA POCHETTE
-  Réglages, page Couleurs, « Couleurs de la pochette, pendant la musique » : Non, L'onde ou Toute la barre.
-  La pochette passe devant le fond d'écran et vos couleurs tant que la musique joue. En pause, ils reviennent tout seuls.
 
 LANCER AVEC WINDOWS
   Réglages, page Général, « Lancer avec Windows ». Coupé au départ. Onde ajoute alors une seule ligne à votre liste de
@@ -98,11 +112,11 @@ SI LA BARRE WINDOWS NE REVIENT PAS
      décochez « Masquer automatiquement la barre des tâches ».
 
 CE QUE FAIT LE PROGRAMME
-  Il ne modifie aucun fichier de Windows. Sur Internet, il lit seulement les mises à jour et ses mascottes sur GitHub, et les agendas que vous reliez ; il n'envoie aucune
-  donnée sur vous. Comme pour tout téléchargement, GitHub voit l'adresse Internet du PC.
+  Il ne modifie aucun fichier de Windows. Sur Internet, il lit seulement les mises à jour et ses mascottes sur GitHub, les agendas que vous reliez,
+  et la météo de la ville que vous avez choisie si ce widget est là ; il n'envoie aucune autre donnée. Comme pour tout téléchargement, GitHub voit l'adresse Internet du PC.
   Il garde vos réglages dans %APPDATA%\Onde (reglages.txt, notes.txt et agenda.txt avec leurs sauvegardes, applis.txt, icones.txt et erreur.txt en cas de plantage).
   Un journal.txt se crée à côté de Onde.exe.
-  Pour le supprimer : quittez Onde, puis effacez Onde.exe, le dossier « mascottes » et ce dossier.
+  Pour le supprimer : sortez vos fichiers du dossier à mot de passe si vous l'utilisez, quittez Onde, puis effacez Onde.exe, le dossier « mascottes » et ce dossier.
   Vous verrez deux processus « Onde » : le second sert à rendre la barre Windows si le premier s'arrête, et à relancer Onde
   si elle a planté.
 
